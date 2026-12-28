@@ -80,7 +80,7 @@
 
 <script setup lang="ts">
 import { ref } from 'vue';
-import { DSAPIContext, DSAPIClient } from 'dianshu-api-sdk';
+import { DSAPIContext, DSAPIClient } from '@yeez-tech/dianshu-api-sdk';
 
 // Debug 模式控制（浏览器控制台可见）
 // - DS_DEBUG: 打开流程日志（设为 '1' 或 'true' 开启，'0' 或 false 关闭）
